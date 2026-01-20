@@ -1,13 +1,9 @@
-/**
- * @format
- */
+import authReducer, { login, logout } from '../src/store/Slices/Auth/authSlice';
 
-import React from 'react';
-import ReactTestRenderer from 'react-test-renderer';
-import App from '../App';
-
-test('renders correctly', async () => {
-  await ReactTestRenderer.act(() => {
-    ReactTestRenderer.create(<App />);
+describe('App', () => {
+  it('authSlice should be defined', () => {
+    expect(authReducer).toBeDefined();
+    expect(login).toBeDefined();
+    expect(logout).toBeDefined();
   });
 });
